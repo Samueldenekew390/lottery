@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/admin-login", "dest": "/admin-login.html" },
+    { "src": "/admin-login.html", "dest": "/admin-login.html" },
+    { "src": "/admin", "dest": "/admin.html" },
+    { "src": "/admin.html", "dest": "/admin.html" },
+    { "src": "/admin-images", "dest": "/admin.html" },
+    { "src": "/admin/images", "dest": "/admin.html" },
+    { "src": "/admin-category-images", "dest": "/admin-category-images.html" },
+    { "src": "/admin/category-images", "dest": "/admin-category-images.html" },
+    { "src": "/category", "dest": "/category.html" },
+    { "src": "/category.html", "dest": "/category.html" },
+    { "src": "/payment", "dest": "/payment.html" },
+    { "src": "/payment.html", "dest": "/payment.html" },
+    { "src": "/success", "dest": "/success.html" },
+    { "src": "/success.html", "dest": "/success.html" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
